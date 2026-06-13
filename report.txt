@@ -1,0 +1,7 @@
+EMAIL EXTRACTION REPORT
+==============================
+Total Unique Emails: 3
+
+business@company.com
+john@gmail.com
+support@yahoo.com
